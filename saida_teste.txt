@@ -1,0 +1,60 @@
+Cod   | Token                | Classe             | Linha | Coluna
+----------------------------------------------------------------------
+0     | #                    | separador          | 1     | 1
+1     | include              | identificador      | 1     | 2
+2     | <                    | operador           | 1     | 10
+3     | stdio                | identificador      | 1     | 11
+4     | .                    | separador          | 1     | 16
+5     | h                    | identificador      | 1     | 17
+6     | >                    | operador           | 1     | 18
+7     | int                  | palavra reservada  | 3     | 1
+8     | main                 | identificador      | 3     | 5
+9     | (                    | separador          | 3     | 9
+10    | )                    | separador          | 3     | 10
+11    | {                    | separador          | 3     | 12
+12    | // Comentario        | comentário         | 4     | 5
+13    | /* \n   Coment...    | comentário         | 6     | 4
+14    | int                  | palavra reservada  | 12    | 5
+15    | contador             | identificador      | 12    | 9
+16    | =                    | operador           | 12    | 18
+17    | 0                    | numero             | 12    | 20
+18    | ;                    | separador          | 12    | 21
+19    | float                | palavra reservada  | 13    | 5
+20    | numero_pi            | identificador      | 13    | 11
+21    | =                    | operador           | 13    | 21
+22    | 3.1415               | numero             | 13    | 23
+23    | ;                    | separador          | 13    | 29
+24    | char                 | palavra reservada  | 14    | 5
+25    | letra                | identificador      | 14    | 10
+26    | =                    | operador           | 14    | 16
+27    | "A"                  | literal            | 14    | 18
+28    | ;                    | separador          | 14    | 21
+29    | if                   | palavra reservada  | 16    | 5
+30    | (                    | separador          | 16    | 8
+31    | contador             | identificador      | 16    | 9
+32    | ==                   | operador           | 16    | 18
+33    | 0                    | numero             | 16    | 21
+34    | )                    | separador          | 16    | 22
+35    | {                    | separador          | 16    | 24
+36    | printf               | identificador      | 17    | 9
+37    | (                    | separador          | 17    | 15
+38    | "Iniciando o 1...    | literal            | 17    | 16
+39    | )                    | separador          | 17    | 39
+40    | ;                    | separador          | 17    | 40
+41    | contador             | identificador      | 18    | 9
+42    | =                    | operador           | 18    | 18
+43    | contador             | identificador      | 18    | 20
+44    | +                    | operador           | 18    | 29
+45    | 1                    | numero             | 18    | 31
+46    | ;                    | separador          | 18    | 32
+47    | }                    | separador          | 19    | 5
+48    | contador             | identificador      | 21    | 5
+49    | =                    | operador           | 21    | 14
+50    | contador             | identificador      | 21    | 16
+51    | +                    | operador           | 21    | 25
+52    | 42                   | numero             | 21    | 27
+53    | ;                    | separador          | 21    | 29
+54    | return               | palavra reservada  | 23    | 5
+55    | 0                    | numero             | 23    | 12
+56    | ;                    | separador          | 23    | 13
+57    | }                    | separador          | 24    | 1
