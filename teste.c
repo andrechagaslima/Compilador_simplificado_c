@@ -1,24 +1,19 @@
-#include <stdio.h>
+int contador = 0;
+float pi = 3.1415;
+char letra = "A";
 
-int main() {
-    // Comentario
+contador = contador + 1;
 
-   /* 
-   Comentario
-   Comentario
-   Comentario
-   */
+if (contador == 1) {
+    contador = contador * 2;
+} else {
+    contador = 0;
+}
 
-    int contador = 0;           
-    float numero_pi = 3.1415;   
-    char letra = "A";           
+while (contador < 10) {
+    contador = contador + 1;
+}
 
-    if (contador == 0) {
-        printf("Iniciando o 123teste!"); 
-        contador = contador + 1;                     
-    }
-
-    contador = contador + 42; 
-
-    return 0; 
+for (int i = 0; i < 5; i = i + 1) {
+    contador = contador + i;
 }

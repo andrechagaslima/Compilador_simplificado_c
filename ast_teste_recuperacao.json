@@ -1,0 +1,18 @@
+{
+  "tipo": "programa",
+  "comandos": [
+    {
+      "tipo": "declaracao",
+      "tipo_var": "int",
+      "variaveis": [
+        {
+          "nome": "y",
+          "valor": {
+            "tipo": "numero",
+            "valor": "10"
+          }
+        }
+      ]
+    }
+  ]
+}
