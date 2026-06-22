@@ -1,19 +1,20 @@
-int contador = 0;
-float pi = 3.1415;
-char letra = "A";
+int x = 0;
+int x = 5;            // erro: redeclaração no mesmo escopo
 
-contador = contador + 1;
+y = x + 1;            // erro: 'y' não declarada
 
-if (contador == 1) {
-    contador = contador * 2;
-} else {
-    contador = 0;
+float f = 2.5;
+int n = f;            // aviso: (float -> int)
+
+int m = "texto";      // erro: tipos incompatíveis (string -> int)
+
+{
+    int interno = 10;
+    x = interno + 1;  
 }
+interno = 2;          // erro: 'interno' fora do escopo do bloco
 
-while (contador < 10) {
-    contador = contador + 1;
+for (int i = 0; i < 3; i = i + 1) {
+    x = x + i;        
 }
-
-for (int i = 0; i < 5; i = i + 1) {
-    contador = contador + i;
-}
+i = 5;                // erro: 'i' fora do escopo do for
